@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Document</title>
+</head>
+<body>
+    
+    <nav class="navbar" >
+        <div class="logo"><img src="images/MileleLogowhite.png" alt="">
+        <div class="menubtn"></div>
+        </div>
+        <div class="God">
+        <ul class="navitems">
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="about.html">ABOUT</a></li>
+            <li><a href="animation.html">SERVICES</a></li>
+            <li class="active nav-item">
+                <a class="nav-link">VEHICLES</a>
+                <div class="dropdown">
+                    <a href="newv.html" class="dropdown-item">New Vehicles</a>
+                    <a href="#" class="dropdown-item">Modified Vehicles</a>
+                    <a href="#" class="dropdown-item">Old Vehicles</a>
+                </div>
+            </li>
+            <li class="nav-item">
+                <a  href="" class="nav-link">TERMS</a>
+                <div class="dropdown">
+                    <a href="#" class="dropdown-item">Terms and Conditions</a>
+                    <a href="#" class="dropdown-item">Privacy Policy</a>
+                </div>
+            </li>
+            <li><a href="#1">CONTACT</a></li>
+            <button class="navbtnn">GET A QUOTE</button>
+        </ul>
+        </div>
+        <button class="navbtn">GET A QUOTE</button>
+    </nav>
+
+    <script>
+        const Menu = document.querySelector(".menubtn")
+        const Nav = document.querySelector(".God")
+
+        Menu.addEventListener('click',() => {
+            Nav.classList.toggle('active')
+            Menu.classList.toggle('active')
+        })
+    </script>
+
+<section class="newv">
+    <div class="left-side">
+        <div class="newv-top">
+            <input type="text" class="search-bar" placeholder="Search...">
+            <li><button class="new-vehicles-nav" onclick="nnav.hidden^=1">New Vehicles
+                <select name="Select" id="Select">
+                    <option value="Toyota">OOO</option>
+                    <option value="FERRARI">AAA</option>
+                    <option value="Lexus">BBB</option>
+                </select>
+            </li>
+            <li><button class="new-vehicles-nav" onclick="mnav.hidden^=1">Modified Vehicles</li>
+        </div>
+        <nav class="hiddennav" id="nnav" hidden>
+            <ul>
+                <li><button class="toyota" onclick="navi.hidden^=1">Toyota</li>
+                <nav class="hiddennav" id="navi" hidden>
+                    <ul class="carbrand">
+                        <li>Camry</li>
+                        <li>Corolla</li>
+                        <li>CRV</li>
+                        <li>CRV</li>
+                    </ul>
+                </nav>
+                <li>Honda</li>
+                <li>Lexus</li>
+                <li>Lexus</li>
+                <li>Lexus</li>
+                <li>Lexus</li>
+                <li>Lexus</li>
+                <li>Lexus</li>
+                <li>Lexus</li>
+                <li>Lexus</li>
+                <li>Lexus</li>
+                <li>Lexus</li>
+                <li>Lexus</li>
+                <li>Lexus</li>
+                <li>Lexus</li>
+                <li>Lexus</li>
+            </ul>
+        </nav>
+        <nav class="hiddennav" id="mnav" hidden>
+            <ul>
+                <li><button class="toyota" onclick="navi.hidden^=1">Toyota</li>
+                <nav class="hiddennav" id="navi" hidden>
+                    <ul class="carbrand">
+                        <li>Camry</li>
+                        <li>Corolla</li>
+                        <li>CRV</li>
+                        <li>CRV</li>
+                    </ul>
+                </nav>
+                <li>Lexus</li>
+                <li>Lexus</li>
+                <li>Lexus</li>
+                <li>Lexus</li>
+                <li>Lexus</li>
+                <li>Lexus</li>
+            </ul>
+        </nav>
+    </div>
+    <div class="new-right-side">
+        <p>Hello World!</p>
+    </div>
+    <div class="mod-right-side">
+        <p>Hello Modified</p>
+    </div>
+
+
+    <script>
+        const New = document.querySelector('.mod-vehicles.nav')
+    </script>
+</section>
+</body>
+</html>

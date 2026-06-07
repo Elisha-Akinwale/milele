@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Document</title>
+</head>
+<body style="color: whitesmoke;">
+        <nav class="navbar" >
+        <div class="logo"><img src="images/MileleLogowhite.png" alt="">
+        <div class="menubtn"></div>
+        </div>
+        <div class="God">
+        <ul class="navitems">
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="about.html">ABOUT</a></li>
+            <li><a href="animation.html">SERVICES</a></li>
+            <li>
+                <a href="vehicles.html">VEHICLES</a>
+                <!-- <div class="dropdown">
+                    <a href="newv.html" class="dropdown-item">New Vehicles</a>
+                    <a href="newvvv.html" class="dropdown-item">Modified Vehicles</a>
+                    <a href="#" class="dropdown-item">Old Vehicles</a>
+                </div> -->
+            </li>
+            <li class="active"><a href="news.html">NEWS</a></li>
+            <li class="nav-item">
+                <a  href="" class="nav-link">TERMS</a>
+                <div class="dropdown">
+                    <a href="#" class="dropdown-item">Terms and Conditions</a>
+                    <a href="#" class="dropdown-item">Privacy Policy</a>
+                </div>
+            </li>
+            <li><a href="#1">CONTACT</a></li>
+            <button class="navbtnn">GET A QUOTE</button>
+        </ul>
+        </div>
+        <button class="navbtn">GET A QUOTE</button>
+    </nav>
+
+    <script>
+        const btn = document.querySelector('.menubtn')
+        const nav = document.querySelector('.God')
+
+        btn.addEventListener('click',() => {
+            nav.classList.toggle('active')
+            btn.classList.toggle('active')
+        })
+
+        function closenav(){
+            document.querySelector('.God').classList.remove('active')
+        }
+    </script>
+
+    <div class="news">
+        <div class="images">
+            <img src="images/homebg.png">
+        </div>
+        <div class="images-p">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Saepe repudiandae consequatur vero similique, corporis autem voluptatibus accusantium at, quas unde fugit totam magnam nobis modi molestiae nisi omnis sit debitis? Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolorum ullam nobis distinctio repellat eius facere voluptatibus? Doloremque porro molestias sint provident, vitae minus dolorem quis unde laudantium iste voluptas minima! Lorem ipsum dolor sit amet consectetur adipisicing elit. Nisi blanditiis harum iusto quas iure? Repudiandae aliquid dolore accusantium explicabo ex! Aspernatur earum sed voluptatem, corporis voluptate quos debitis voluptatibus nesciunt!lorem</p>
+        </div>
+    </div>
+
+    <div class="news">
+        <div class="images">
+            <img src="images/homebg.png">
+        </div>
+        <div class="images-p">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Saepe repudiandae consequatur vero similique, corporis autem voluptatibus accusantium at, quas unde fugit totam magnam nobis modi molestiae nisi omnis sit debitis? Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolorum ullam nobis distinctio repellat eius facere voluptatibus? Doloremque porro molestias sint provident, vitae minus dolorem quis unde laudantium iste voluptas minima! Lorem ipsum dolor sit amet consectetur adipisicing elit. Nisi blanditiis harum iusto quas iure? Repudiandae aliquid dolore accusantium explicabo ex! Aspernatur earum sed voluptatem, corporis voluptate quos debitis voluptatibus nesciunt!lorem</p>
+        </div>
+    </div>
+
+
+    <footer class="locations" id="1">
+        <div class="footerhead">
+            <h1>OUR LOCATIONS</h1>
+        </div>
+
+        <div class="footercols">
+            <div class="footercol">
+                <p>Head Office <br>Suite AF-12 & AF-13 <br>Samari Retail Dubai, <br>United Arab Emirates <br>Contact No: +971 4 3235991 <br>Whatsapp No: +971 504996459</p>
+            </div>
+            <div class="footercol">
+                <p>Head Office <br>Suite AF-12 & AF-13 <br>Samari Retail Dubai, <br>United Arab Emirates <br>Contact No: +971 4 3235991 <br>Whatsapp No: +971 504996459</p>
+            </div>
+            <div class="footercol">
+                <p>Head Office <br>Suite AF-12 & AF-13 <br>Samari Retail Dubai, <br>United Arab Emirates <br>Contact No: +971 4 3235991 <br>Whatsapp No: +971 504996459</p>
+            </div>
+            <div class="footercol">
+                <p>Head Office <br>Suite AF-12 & AF-13 <br>Samari Retail Dubai, <br>United Arab Emirates <br>Contact No: +971 4 3235991 <br>Whatsapp No: +971 504996459</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

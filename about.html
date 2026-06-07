@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Document</title>
+</head>
+<body>
+    
+    <nav class="navbar" >
+        <div class="logo"><img src="images/MileleLogowhite.png" alt="">
+        <div class="menubtn"></div>
+        </div>
+        <div class="God">
+        <ul class="navitems">
+            <li><a href="index.html">HOME</a></li>
+            <li class="active"><a href="about.html">ABOUT</a></li>
+            <li><a href="animation.html">SERVICES</a></li>
+            <li class="nav-item">
+                <a href="vehicles.html">VEHICLES</a>
+                <!-- <div class="dropdown">
+                    <a href="newv.html" class="dropdown-item">New Vehicles</a>
+                    <a href="#" class="dropdown-item">Modified Vehicles</a>
+                    <a href="#" class="dropdown-item">Old Vehicles</a>
+                </div> -->
+            </li>
+            <li><a href="news.html">NEWS</a></li>
+            <li class="nav-item">
+                <a  href="" class="nav-link">TERMS</a>
+                <div class="dropdown">
+                    <a href="#" class="dropdown-item">Terms and Conditions</a>
+                    <a href="#" class="dropdown-item">Privacy Policy</a>
+                </div>
+            </li>
+            <li><a href="#1">CONTACT</a></li>
+            <button class="navbtnn">GET A QUOTE</button>
+        </ul>
+        </div>
+        <button class="navbtn">GET A QUOTE</button>
+    </nav>
+
+    <script>
+        const Menu = document.querySelector(".menubtn")
+        const Nav = document.querySelector(".God")
+
+        Menu.addEventListener('click',() => {
+            Nav.classList.toggle('active')
+            Menu.classList.toggle('active')
+        })
+
+        function closenav() {
+            document.querySelector('.God').classList.remove('active')
+        }
+    </script>
+
+    <section class="about" onclick="closenav()">
+
+        <div class="one">
+            <img src="images/IMG_9887 (1) (1).jpg" alt="">
+
+            <p>       Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit esse necessitatibus nulla consequatur laboriosam, accusamus dolorem, tempora assumenda omnis sed ullam earum in doloremque incidunt maxime, neque quisquam eaque vitae?. Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium doloribus illum architecto nesciunt fuga sapiente cupiditate quibusdam quaerat! Exercitationem perferendis, nisi culpa cumque illum ab odit aliquid optio nobis iusto? <br>        Lorem ipsum dolor sit amet, consectetur ad <span class="sone">ipisicing elit. Accusamus, quidem possimus aut ducimus quos mollitia amet deleniti exercitationem soluta. Quibusdam, eum reiciendis. Nihil ullam nulla provident dolorem eos quasi tem</span>pora. Lorem ipsum dolor sit amet consectetur adipisicing elit. Laudantium dolorum quis tenetur voluptatum aspernatur ex assumenda harum totam, eveniet dolores asperiores obcaecati necessitatibus ratione, magnam quaerat natus neque recusandae perspiciatis! <span class="stwo"> Lorem ipsum dolor sit amet, consectetur adipisicing elit. Beatae dicta </span> Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus, soluta. Modi minus, explicabo corporis quae delectus exercitationem perspiciatis aperiam maiores nemo cumque necessitatibus reiciendis molestiae. Minima perferendis eius vel vero.
+            uos. Natus beatae quas rerum reiciendis! Velit earum repellat cumque. Facere, odio totam! Lorem ipsum dolor sit amet consectetur adipisicing elit. Expedita voluptate odit ratione distinctio ad possimus nihil dolorem inventore veniam repudiandae veritatis voluptas dolorum eius atque soluta, ipsum culpa, quos doloremque! Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quo dolorem unde vel dolore neque porro repudiandae facere, incidunt velit fugit, illum labore adipisci perspiciatis. Impedit nemo quisquam quibusdam esse iure.</p>
+        </div>
+        <div class="two">
+            <img src="images/IMG_9887 (1) (1).jpg" alt="">
+
+            <p>       Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit esse necessitatibus nulla consequatur laboriosam, accusamus dolorem, tempora assumenda omnis sed ullam earum in doloremque incidunt maxime, neque quisquam eaque vitae?. Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium doloribus illum architecto nesciunt fuga sapiente cupiditate quibusdam quaerat! Exercitationem perferendis, nisi culpa cumque illum ab odit aliquid optio nobis iusto? <br>        Lorem ipsum dolor sit amet, consectetur ad <span class="sone">ipisicing elit. Accusamus, quidem possimus aut ducimus quos mollitia amet deleniti exercitationem soluta. Quibusdam, eum reiciendis. Nihil ullam nulla provident dolorem eos quasi tem</span>pora. Lorem ipsum dolor sit amet consectetur adipisicing elit. Laudantium dolorum quis tenetur voluptatum aspernatur ex assumenda harum totam, eveniet dolores asperiores obcaecati necessitatibus ratione, magnam quaerat natus neque recusandae perspiciatis! <span class="stwo"> Lorem ipsum dolor sit amet, consectetur adipisicing elit. Beatae dicta </span> Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus, soluta. Modi minus, explicabo corporis quae delectus exercitationem perspiciatis aperiam maiores nemo cumque necessitatibus reiciendis molestiae. Minima perferendis eius vel vero.
+            qrerum reiciendis! Velit earum repellat cumque. Facere, odio totam! Lorem ipsum dolor sit amet consectetur adipisicing elit. Expedita voluptate odit ratione distinctio ad possimus nihil dolorem inventore veniam repudiandae veritatis voluptas dolorum eius atque soluta, ipsum culpa, quos doloremque! Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quo dolorem unde vel dolore neque porro repudiandae facere, incidunt velit fugit, illum labore adipisci perspiciatis. Impedit nemo quisquam quibusdam esse iure.</p>
+        </div>
+
+    </section>
+
+    <footer class="locations" id="1">
+        <div class="footerhead">
+            <h1>OUR LOCATIONS</h1>
+        </div>
+
+        <div class="footercols">
+            <div class="footercol">
+                <p>Head Office <br>Suite AF-12 & AF-13 <br>Samari Retail Dubai, <br>United Arab Emirates <br>Contact No: +971 4 3235991 <br>Whatsapp No: +971 504996459</p>
+            </div>
+            <div class="footercol">
+                <p>Head Office <br>Suite AF-12 & AF-13 <br>Samari Retail Dubai, <br>United Arab Emirates <br>Contact No: +971 4 3235991 <br>Whatsapp No: +971 504996459</p>
+            </div>
+            <div class="footercol">
+                <p>Head Office <br>Suite AF-12 & AF-13 <br>Samari Retail Dubai, <br>United Arab Emirates <br>Contact No: +971 4 3235991 <br>Whatsapp No: +971 504996459</p>
+            </div>
+            <div class="footercol">
+                <p>Head Office <br>Suite AF-12 & AF-13 <br>Samari Retail Dubai, <br>United Arab Emirates <br>Contact No: +971 4 3235991 <br>Whatsapp No: +971 504996459</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

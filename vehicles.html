@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Document</title>
+</head>
+<body>
+        <nav class="navbar" >
+        <div class="logo"><img src="images/MileleLogowhite.png" alt="">
+        <div class="menubtn"></div>
+        </div>
+        <div class="God">
+        <ul class="navitems">
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="about.html">ABOUT</a></li>
+            <li><a href="animation.html">SERVICES</a></li>
+            <li class="active">
+                <a href="vehicles.html">VEHICLES</a>
+                <!-- <div class="dropdown">
+                    <a href="newv.html" class="dropdown-item">New Vehicles</a>
+                    <a href="newvvv.html" class="dropdown-item">Modified Vehicles</a>
+                    <a href="#" class="dropdown-item">Old Vehicles</a>
+                </div> -->
+            </li>
+            <li><a href="news.html">NEWS</a></li>
+            <li class="nav-item">
+                <a  href="" class="nav-link">TERMS</a>
+                <div class="dropdown">
+                    <a href="#" class="dropdown-item">Terms and Conditions</a>
+                    <a href="#" class="dropdown-item">Privacy Policy</a>
+                </div>
+            </li>
+            <li><a href="#1">CONTACT</a></li>
+            <button class="navbtnn">GET A QUOTE</button>
+        </ul>
+        </div>
+        <button class="navbtn">GET A QUOTE</button>
+    </nav>
+
+    <script>
+        const btn = document.querySelector('.menubtn')
+        const nav = document.querySelector('.God')
+
+        btn.addEventListener('click',() => {
+            nav.classList.toggle('active')
+            btn.classList.toggle('active')
+        })
+
+        function closenav(){
+            document.querySelector('.God').classList.remove('active')
+        }
+    </script>
+
+    <section class="woo" style="padding: 30px;" onclick="closenav()">
+
+        <div class="vtop" style="display: flex; justify-content: space-between;">
+            <input type="text" class="search-barr" id="searchBox" placeholder="Search by name...">
+            
+            <div class="filter-buttons">
+                <button class="filter-btn active" onclick="filterItems('all')">All</button>
+                <button class="filter-btn" onclick="filterItems('electronics')">Electronics</button>
+                <button class="filter-btn" onclick="filterItems('clothing')">Clothing</button>
+                <button class="filter-btn" onclick="filterItems('books')">Books</button>
+                <button class="filter-btn" onclick="filterItems('sports')">Sports</button>
+            </div>
+            <div class="plsb"><p style="text-align: right;">filter</p></div>
+            </div>
+            
+        </div>
+        <div class="secondcolss">
+            <div class="secondcol" data-category="electronics">
+                <img src="images/ambulance.jpg" alt="">
+                <p class="search">Toyota Hilux 2020 </p>
+            </div>
+            <div class="secondcol" data-category="sports">
+                <img src="images/sedan.jpg" alt="">
+                <p class="search">Toyota Hilux 2020 </p>
+            </div>
+            <div class="secondcol" data-category="clothing">
+                <img src="images/suv.jpg" alt="">
+                <p class="search">Toyota Hilux 2020 </p>
+            </div>
+            <div class="secondcol" data-category="electronics">
+                <img src="images/sportscar.jpg" alt="">
+                <p class="search">Toyota Hilux 2020 </p>
+            </div>
+            <div class="secondcol" data-category="sports">
+                <img src="images/suv.jpg" alt="">
+                <p class="search">Toyota Hilux 2020 </p>
+            </div>
+
+            <div class="secondcol" data-category="clothing">
+                <img src="images/sportscar.jpg" alt="">
+                <p class="search">Venza</p>
+            </div>
+            <div class="secondcol" data-category="sports">
+                <img src="images/carparts.jpg" alt="">
+                <p class="search">Toyota CRV </p>
+            </div>
+            <div class="secondcol" data-category="electronics">
+                <img src="images/sedan.jpg" alt="">
+                <p class="search">Toyota Supra </p>
+            </div>
+            <div class="secondcol" data-category="sports">
+                <img src="images/carparts.jpg" alt="">
+                <p class="search">Toyota Hilux 2020 </p>
+            </div>
+        </div>
+
+        <div class="no-results" id="noResults">No items found matching your search.</div>
+    </section>
+    
+    <script>
+        // Filter by category
+        function filterItems(category) {
+            const items = document.querySelectorAll('.secondcol');
+            const buttons = document.querySelectorAll('.filter-btn');
+            const noResults = document.getElementById('noResults');
+            
+            // Update active button
+            buttons.forEach(btn => btn.classList.remove('active'));
+            event.target.classList.add('active');
+            
+            // Filter items
+            let visibleCount = 0;
+            items.forEach(secondcol => {
+                if(category === 'all' || secondcol.dataset.category === category){
+                    secondcol.classList.remove('hidden');
+                    visibleCount++;
+                } else {
+                    secondcol.classList.add('hidden');
+                }
+            })
+
+            // Show no results message
+            noResults.classList.toggle('show', visibleCount === 0);
+        }
+
+        // Search functionality
+        const searchBox = document.getElementById('searchBox');
+        searchBox.addEventListener('input', function() {
+            const searchTerm = this.value.toLowerCase();
+            const items = document.querySelectorAll('.secondcol');
+            const noResults = document.getElementById('noResults');
+            let visibleCount = 0;
+
+            items.forEach(secondcol => {
+                const title = secondcol.querySelector('.search').textContent.toLowerCase();
+                
+                if (title.includes(searchTerm)) {
+                    secondcol.classList.remove('hidden');
+                    visibleCount++;
+                } else {
+                    secondcol.classList.add('hidden');
+                }
+            });
+
+            // Show no results message
+            noResults.classList.toggle('show', visibleCount === 0);
+        });    
+    </script>
+
+    <footer class="locations" id="1">
+        <div class="footerhead">
+            <h1>OUR LOCATIONS</h1>
+        </div>
+
+        <div class="footercols">
+            <div class="footercol">
+                <p>Head Office <br>Suite AF-12 & AF-13 <br>Samari Retail Dubai, <br>United Arab Emirates <br>Contact No: +971 4 3235991 <br>Whatsapp No: +971 504996459</p>
+            </div>
+            <div class="footercol">
+                <p>Head Office <br>Suite AF-12 & AF-13 <br>Samari Retail Dubai, <br>United Arab Emirates <br>Contact No: +971 4 3235991 <br>Whatsapp No: +971 504996459</p>
+            </div>
+            <div class="footercol">
+                <p>Head Office <br>Suite AF-12 & AF-13 <br>Samari Retail Dubai, <br>United Arab Emirates <br>Contact No: +971 4 3235991 <br>Whatsapp No: +971 504996459</p>
+            </div>
+            <div class="footercol">
+                <p>Head Office <br>Suite AF-12 & AF-13 <br>Samari Retail Dubai, <br>United Arab Emirates <br>Contact No: +971 4 3235991 <br>Whatsapp No: +971 504996459</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Filter Items</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f5f5f5;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 30px;
+        }
+
+        /* Filter Buttons */
+        .filter-buttons {
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 30px;
+        }
+
+        .filter-btn {
+            padding: 10px 20px;
+            border: 2px solid #0066cc;
+            background: white;
+            color: #0066cc;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: all 0.3s;
+        }
+
+        .filter-btn:hover {
+            background: #e6f2ff;
+        }
+
+        .filter-btn.active {
+            background: #0066cc;
+            color: white;
+        }
+
+        /* Search Box */
+        .search-box {
+            width: 100%;
+            padding: 12px 20px;
+            font-size: 16px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            transition: border 0.3s;
+        }
+
+        .search-box:focus {
+            outline: none;
+            border-color: #0066cc;
+        }
+
+        /* Items Grid */
+        .items-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .item {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            border: 2px solid #e0e0e0;
+            transition: all 0.3s;
+        }
+
+        .item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            border-color: #0066cc;
+        }
+
+        .item.hidden {
+            display: none;
+        }
+
+        .item-category {
+            display: inline-block;
+            padding: 5px 12px;
+            background: #0066cc;
+            color: white;
+            border-radius: 15px;
+            font-size: 12px;
+            margin-bottom: 10px;
+        }
+
+        .item-title {
+            font-size: 20px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 8px;
+        }
+
+        .item-description {
+            color: #666;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
+        .item-price {
+            font-size: 18px;
+            font-weight: bold;
+            color: #27ae60;
+            margin-top: 10px;
+        }
+
+        .no-results {
+            text-align: center;
+            padding: 40px;
+            color: #999;
+            font-size: 18px;
+            display: none;
+        }
+
+        .no-results.show {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Product Filter</h1>
+
+        <!-- Search Box -->
+        <input type="text" class="search-box" id="searchBox" placeholder="Search by name...">
+
+        <!-- Filter Buttons -->
+        <div class="filter-buttons">
+            <button class="filter-btn active" onclick="filterItems('all')">All</button>
+            <button class="filter-btn" onclick="filterItems('electronics')">Electronics</button>
+            <button class="filter-btn" onclick="filterItems('clothing')">Clothing</button>
+            <button class="filter-btn" onclick="filterItems('books')">Books</button>
+            <button class="filter-btn" onclick="filterItems('sports')">Sports</button>
+        </div>
+
+        <!-- Items Grid -->
+        <div class="items-grid" id="itemsGrid">
+            <!-- Electronics -->
+            <div class="item" data-category="electronics">
+                <span class="item-category">Electronics</span>
+                <div class="item-title">Wireless Headphones</div>
+                <div class="item-description">High-quality sound with noise cancellation</div>
+                <div class="item-price">$79.99</div>
+            </div>
+
+            <div class="item" data-category="electronics">
+                <span class="item-category">Electronics</span>
+                <div class="item-title">Smart Watch</div>
+                <div class="item-description">Track your fitness and stay connected</div>
+                <div class="item-price">$199.99</div>
+            </div>
+
+            <div class="item" data-category="electronics">
+                <span class="item-category">Electronics</span>
+                <div class="item-title">Laptop Stand</div>
+                <div class="item-description">Ergonomic aluminum design for better posture</div>
+                <div class="item-price">$49.99</div>
+            </div>
+
+            <!-- Clothing -->
+            <div class="item" data-category="clothing">
+                <span class="item-category">Clothing</span>
+                <div class="item-title">Cotton T-Shirt</div>
+                <div class="item-description">Comfortable and breathable fabric</div>
+                <div class="item-price">$24.99</div>
+            </div>
+
+            <div class="item" data-category="clothing">
+                <span class="item-category">Clothing</span>
+                <div class="item-title">Denim Jeans</div>
+                <div class="item-description">Classic blue jeans with modern fit</div>
+                <div class="item-price">$59.99</div>
+            </div>
+
+            <div class="item" data-category="clothing">
+                <span class="item-category">Clothing</span>
+                <div class="item-title">Winter Jacket</div>
+                <div class="item-description">Warm and waterproof for cold weather</div>
+                <div class="item-price">$129.99</div>
+            </div>
+
+            <!-- Books -->
+            <div class="item" data-category="books">
+                <span class="item-category">Books</span>
+                <div class="item-title">JavaScript Guide</div>
+                <div class="item-description">Complete guide to modern JavaScript</div>
+                <div class="item-price">$39.99</div>
+            </div>
+
+            <div class="item" data-category="books">
+                <span class="item-category">Books</span>
+                <div class="item-title">Design Thinking</div>
+                <div class="item-description">Learn creative problem-solving techniques</div>
+                <div class="item-price">$34.99</div>
+            </div>
+
+            <div class="item" data-category="books">
+                <span class="item-category">Books</span>
+                <div class="item-title">Cooking Basics</div>
+                <div class="item-description">Essential recipes for beginners</div>
+                <div class="item-price">$29.99</div>
+            </div>
+
+            <!-- Sports -->
+            <div class="item" data-category="sports">
+                <span class="item-category">Sports</span>
+                <div class="item-title">Yoga Mat</div>
+                <div class="item-description">Non-slip surface for comfortable practice</div>
+                <div class="item-price">$34.99</div>
+            </div>
+
+            <div class="item" data-category="sports">
+                <span class="item-category">Sports</span>
+                <div class="item-title">Running Shoes</div>
+                <div class="item-description">Lightweight with excellent cushioning</div>
+                <div class="item-price">$89.99</div>
+            </div>
+
+            <div class="item" data-category="sports">
+                <span class="item-category">Sports</span>
+                <div class="item-title">Water Bottle</div>
+                <div class="item-description">Insulated stainless steel, 32oz capacity</div>
+                <div class="item-price">$24.99</div>
+            </div>
+        </div>
+
+        <div class="no-results" id="noResults">No items found matching your search.</div>
+    </div>
+
+    <script>
+        // Filter by category
+        function filterItems(category) {
+            const items = document.querySelectorAll('.item');
+            const buttons = document.querySelectorAll('.filter-btn');
+            const noResults = document.getElementById('noResults');
+            
+            // Update active button
+            buttons.forEach(btn => btn.classList.remove('active'));
+            event.target.classList.add('active');
+            
+            // Filter items
+            let visibleCount = 0;
+            items.forEach(item => {
+                if (category == 'all' || item.dataset.category == category) {
+                    item.classList.remove('hidden');
+                    visibleCount++;
+                } else {
+                    item.classList.add('hidden');
+                }
+            });
+
+            // Show no results message
+            noResults.classList.toggle('show', visibleCount === 0);
+        }
+
+        // Search functionality
+        const searchBox = document.getElementById('searchBox');
+        searchBox.addEventListener('input', function() {
+            const searchTerm = this.value.toLowerCase();
+            const items = document.querySelectorAll('.item');
+            const noResults = document.getElementById('noResults');
+            let visibleCount = 0;
+
+            items.forEach(item => {
+                const title = item.querySelector('.item-title').textContent.toLowerCase();
+                const description = item.querySelector('.item-description').textContent.toLowerCase();
+                
+                if (title.includes(searchTerm) || description.includes(searchTerm)) {
+                    item.classList.remove('hidden');
+                    visibleCount++;
+                } else {
+                    item.classList.add('hidden');
+                }
+            });
+
+            // Show no results message
+            noResults.classList.toggle('show', visibleCount === 0);
+        });
+    </script>
+</body>
+</html>

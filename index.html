@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Milele</title>
+</head>
+<body>
+    
+    <nav class="navbar" >
+        <div class="logo"><img src="images/MileleLogowhite.png" alt="">
+        <div class="menubtn"></div>
+        </div>
+        <div class="God">
+        <ul class="navitems">
+            <li class="active"><a href="index.html">HOME</a></li>
+            <li><a href="about.html">ABOUT</a></li>
+            <li><a href="animation.html">SERVICES</a></li>
+            <li>
+                <a href="vehicles.html">VEHICLES</a>
+                <!-- <div class="dropdown">
+                    <a href="newv.html" class="dropdown-item">New Vehicles</a>
+                    <a href="#" class="dropdown-item">Modified Vehicles</a>
+                    <a href="#" class="dropdown-item">Old Vehicles</a>
+                </div> -->
+            </li>
+            <li><a href="news.html">NEWS</a></li>
+            <li class="nav-item">
+                <a  href="" class="nav-link">TERMS</a>
+                <div class="dropdown">
+                    <a href="#" class="dropdown-item">Terms and Conditions</a>
+                    <a href="#" class="dropdown-item">Privacy Policy</a>
+                </div>
+            </li>
+            <li><a href="#1">CONTACT</a></li>
+            <button class="navbtnn">GET A QUOTE</button>
+        </ul>
+        </div>
+        <button class="navbtn">GET A QUOTE</button>
+    </nav>
+
+    <script>
+        const Menu = document.querySelector(".menubtn")
+        const Nav = document.querySelector(".God")
+
+        Menu.addEventListener('click',() => {
+            Nav.classList.toggle('active')
+            Menu.classList.toggle('active')
+        })
+
+        function closenav() {
+            document.querySelector('.God').classList.remove('active')
+        }
+    </script>
+
+
+    <section class="firstsec" id="fs" onclick="closenav()">    <video autoplay muted loop plays-inline class="backvid">
+        <source src="images/Rolls-Royce-Promo-Video-3.mp4" type="video/mp4">
+    </video>
+    <div class="icons">
+        <p>Icon</p>
+        <p>Icon</p>
+        <p>Icon</p>
+    </div>
+    <img src="images/homecar.png" alt="Car" class="car">
+    <div class="hometxts">
+        <div class="firsttxt"><h4>We export vehicles to all over the world</h4></div>
+        <h1>Sales<br>IMPORT & EXPORT</h1>
+        <h3>lorem ipsum dor svcdkvvdc kudcc woudyuc jfxjtyg <br> wueyc  wucuyv wu wu lwucwcyffdwyc cwu <br>yiwctdic ssgsku</h3>
+        <button class="homebtn">OUR SERVICES</button>
+    </div>
+    </section>
+
+
+
+    <section class="secondsec">
+        <div class="secondhead">
+            <p>//OUR CARS</p>
+            <h1><a href="newv.html">NEW ARRIVALS</a></h1>
+        </div>
+
+        <div class="secondcols">
+            <div class="secondcol secondcol1">
+                <img src="images/ambulance.jpg" alt="">
+                <p>Toyota Hilux 2020 </p>
+            </div>
+            <div class="secondcol secondcol2">
+                <img src="images/sedan.jpg" alt="">
+                <p>Toyota Hilux 2020 </p>
+            </div>
+            <div class="secondcol secondcol3">
+                <img src="images/suv.jpg" alt="">
+                <p>Toyota Hilux 2020 </p>
+            </div>
+            <div class="secondcol secondcol3">
+                <img src="images/sportscar.jpg" alt="">
+                <p>Toyota Hilux 2020 </p>
+            </div>
+            <div class="secondcol secondcol3">
+                <img src="images/carparts.jpg" alt="">
+                <p>Toyota Hilux 2020 </p>
+            </div>
+            <div class="secondcol secondcol3">
+                <img src="images/sedan.jpg" alt="">
+                <p>Toyota Hilux 2020 </p>
+            </div>
+            <div class="secondcol secondcol33">
+                <img src="images/suv.jpg" alt="">
+                <p>Toyota Hilux 2020 </p>
+            </div>
+            <div class="secondcol secondcol33">
+                <img src="images/sportscar.jpg" alt="">
+                <p>Toyota Hilux 2020 </p>
+            </div>
+            <div class="secondcol secondcol33">
+                <img src="images/carparts.jpg" alt="">
+                <p>Toyota Hilux 2020 </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- <script>
+        const nav = document.getElementById("secondnav");
+        secondnav.addEventListener('click',() => secondcols.style.transform = "translateX(-30%)")
+    </script> -->
+
+
+
+
+    <section class="thirdsec">
+        <h1>//OUR SERVICES</h1>
+        <div class="carbox">
+            <div class="repair repair1"><img src="images/ambulance.jpg" alt="">AMBULANCES</div>
+            <div class="repair repair2"><img src="images/sportscar.jpg" alt="">SPORT CARS</div>
+            <div class="repair repair3"><img src="images/luxury.jpg" alt="">LUXURY CARS</div>
+            <div class="repair repair4"><img src="images/suv.jpg" alt="">SUVs</div>
+            <div class="repair repair5"><img src="images/carparts.jpg" alt="">CAR PARTS</div>
+            <div class="thirdimg">
+                <img src="images/MileleLogowhite.png" alt="">
+            </div>
+        </div>
+        <div class="thirdtxts">
+            <p class="th-one">ABOUT US</p>
+            <h2 class="th-two">WE'RE COMMITED TO <br> MEET THE QUALITY</h2>
+            <p class="th-three">yrxxx kfd6ur fr drzx reerrxr tez yez tyes trersxe tyeez4wz ree yvt ouyv tc <br>rss55x 5sex 75ze ss5exyt uttfrd yggcchdzg ytytdde y uuw ei r uread 6ds4 e4wa </p>
+            <div class="th-cards">
+                <div class="hm">
+                    <div class="th-card">
+                        <p class="th-number">SEDAN</p>
+                    </div>
+                    <div class="th-card">
+                        <p class="th-number">SPORTS</p>
+                    </div>
+                    <div class="th-card">
+                        <p class="th-number">LUXURY</p>
+                    </div>
+                    <div class="th-card">
+                        <p class="th-number">SUVs</p>
+                    </div>
+                </div>
+                <div class="th-cardd">
+                    <p class="th-number">AMBULANCES</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <section class="fourthsec">
+        <!-- <div class="fourthimg">
+            <img src="images/homecar.png" alt="">
+        </div>
+        <div class="fourthtxts">
+            <p class="f-head">//OUR MISSION</p>
+            <h1>YOUR SAFETY IS OUR FIRST PRIORITY</h1>
+            <p class="f-txt">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Aut debitis eligendi blanditiis quaerat facere suscipit eius laboriosam facilis vitae voluptatum beatae, corporis doloremque illum nisi voluptas sed voluptatem ipsam. Reprehenderit.</p>
+            <div class="f-checks">
+                <div class="f-check">24/7 SUPPORT</div>
+                <div class="f-check">EXPERT TEAM</div>
+                <div class="f-check">SMART TOOLS</div>
+                <div class="f-check">FAST WORK</div>
+            </div>
+        </div>
+        <div class="f-login">
+            <div class="f-logcont">
+            <p>GET A QUOTE</p>
+            <input type="text" placeholder="Name">
+            <input type="email" placeholder="Email">
+            <input type="tel" placeholder="No.">
+            <button class="f-btn">GET</button>
+            </div>
+        </div> -->
+
+        <p class="fo-topic">Discover Milele</p>
+        <div class="scroll-containerr">
+            <div class="logoss">
+                <div class="log"><img src="images/homebg.png" alt=""><p>Milele Celebrates 40 years anniversary</p></div>
+                <div class="log"><img src="images/homebg.png" alt=""><p>Milele Celebrates 40 years anniversary</p></div>
+                <div class="log"><img src="images/homebg.png" alt=""><p>Milele Celebrates 40 years anniversary</p></div>
+                <div class="log"><img src="images/homebg.png" alt=""><p>Milele Celebrates 40 years anniversary</p></div>
+                <div class="log"><img src="images/homebg.png" alt=""><p>Milele Celebrates 40 years anniversary</p></div>
+                <div class="log"><img src="images/homebg.png" alt=""><p>Milele Celebrates 40 years anniversary</p></div>
+
+            </div>
+        </div>
+        <button class="fo-btn">Read More</button>
+
+    </section>
+
+    <section class="lastsec">
+        <div class="scroll-container">
+            <div class="logos">
+                <img src="images/2025102808161602.png" alt="">
+                <img src="images/2025102808161602.png" alt="">
+                <img src="images/2025102808161602.png" alt="">
+                <img src="images/2025102808161602.png" alt="">
+                <img src="images/2025102808161602.png" alt="">
+                <img src="images/2025102808161602.png" alt="">
+            </div>
+        </div>
+    </section>
+
+    <footer class="locations" id="1">
+        <div class="footerhead">
+            <h1>OUR LOCATIONS</h1>
+        </div>
+
+        <div class="footercols">
+            <div class="footercol">
+                <p>Head Office <br>Suite AF-12 & AF-13 <br>Samari Retail Dubai, <br>United Arab Emirates <br>Contact No: +971 4 3235991 <br>Whatsapp No: +971 504996459</p>
+            </div>
+            <div class="footercol">
+                <p>Head Office <br>Suite AF-12 & AF-13 <br>Samari Retail Dubai, <br>United Arab Emirates <br>Contact No: +971 4 3235991 <br>Whatsapp No: +971 504996459</p>
+            </div>
+            <div class="footercol">
+                <p>Head Office <br>Suite AF-12 & AF-13 <br>Samari Retail Dubai, <br>United Arab Emirates <br>Contact No: +971 4 3235991 <br>Whatsapp No: +971 504996459</p>
+            </div>
+            <div class="footercol">
+                <p>Head Office <br>Suite AF-12 & AF-13 <br>Samari Retail Dubai, <br>United Arab Emirates <br>Contact No: +971 4 3235991 <br>Whatsapp No: +971 504996459</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+<!-- <script>
+    // const secondcols = document.querySelectorAll("secondcols")
+    // const secondnav = document.getElementById("secondnav")
+
+    // secondnav.addEventListener('click',() => secondcols.s)
+
+    // var Slidercol = function(manual){
+    //     secondcols.forEach((secondcol) => {
+    //         secondcol.classList.remove("active")
+    //     })
+
+    //     secondcols[manual].classList.add("active")
+    // }
+    // secondnav.addEventListener('click',() => {Slidercol(i)})
+
+    var secondcols = document.getElementById("secondcols");
+    function slide(){
+        secondcols.style.display = "none"
+    }
+</script> -->
+
+            <!-- <li><button onclick="nav.hidden^=1">VEHICLES</li>
+            <nav class="hiddennav" id="nav" hidden>
+                <ul>
+                    <li><a href="newv.html">New Vehicles</a></li>
+                    <li>Modified Vehicles</li>
+                    <li>Old Vehicles</li>
+                </ul>
+            </nav> -->
+</html>
